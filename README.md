@@ -19,6 +19,7 @@ What I Am Learning
 - Cybersecurity Fundamentals
 - Network Troubleshooting
 - Network Configuration
+- CCNA 
 
 Practical Projects and Assignments
 
