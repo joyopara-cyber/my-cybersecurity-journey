@@ -1,0 +1,53 @@
+Four-Device Network Design and Configuration Using Cisco Packet Tracer
+
+1. Project Overview
+
+This project involved designing and configuring a computer network using Cisco Packet Tracer.
+
+The network demonstrates communication between four computers through interconnected networking devices.
+
+2. Network Devices Used
+
+- 1 Cisco ISR4331 Router
+- 1 Cisco 3560-24PS Multilayer Switch
+- 2 Cisco 2960-24TT Switches
+- 4 PC workstations
+
+3. Network Topology
+
+The router connects to a multilayer switch, which connects to two access switches. Each access switch connects to two computers.
+
+The two access switches also have a direct connection between them.
+
+4. Configuration and Implementation
+
+- Designed the network topology.
+- Connected all networking devices.
+- Configured IP addresses.
+- Configured network interfaces.
+- Performed connectivity tests using the ping command.
+
+5. Testing and Results
+
+Connectivity testing was successful.
+
+All four computers were able to communicate with one another, confirming successful network connectivity.
+
+6. Tools Used
+
+Cisco Packet Tracer.
+
+7. Skills Demonstrated
+
+- Network topology design
+- IP addressing
+- Router configuration
+- Switch configuration
+- Network connectivity testing
+- Basic troubleshooting
+
+8. Learning Outcome
+
+This practical improved my understanding of network infrastructure, device connectivity, IP addressing and communication between computers on a network.
+
+Author: Joy Opara
